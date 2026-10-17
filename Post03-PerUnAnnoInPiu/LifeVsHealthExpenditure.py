@@ -14,10 +14,12 @@ import numpy as np
 #load data into a DataFrame object:
 
 #leggere da FILE
-
+"""
 DatiUnAnno = pd.read_csv('data_census_1861_adjusted_age.csv')
 
 AgeClasses=np.unique(DatiUnAnno.age_class.astype(str))
+
+
 i=0
 for country in Countries:
     i+=1
@@ -41,7 +43,7 @@ for country in Countries:
 plt.grid()
 plt.show()
 #print("---",i%4)
-
+"""
 # GRAFICO COMPLESSIVO
 
 LifeHealthExp2 = pd.read_csv('life-expectancy-vs-health-expenditure.csv')

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- inizio della pagina web-->
+
+<html>
+
+<!-- head: contiene tutto ciò che non si vede del sito-->
+<head>
+	<!-- rende il sito responsive: adattabile a vari tipi di device-->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- importa il file di stile css con le caratteristiche grafiche del sito-->
+	<link rel="stylesheet" type="text/css" href="..\stile.css">
+
+	<!-- definisce il nome della cartella del bowser-->
+	<title> 
+	Calcio
+	</title> 
+	
+	<!-- per usare latex-->
+	<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+	
+	<!-- CONTATORE -->
+	<script data-goatcounter="https://occhialimatematici.goatcounter.com/count"
+    async src="//gc.zgo.at/count.js"></script>
+    
+    <!-- COMMENTI -->
+    <script async src="https://talk.hyvor.com/embed/embed.js" type="module"></script>
+    
+</head>
+
+	
+<!-- body: qui va messo tutto ciò che si vede nella pagina-->	
+<body>  
+
+<!-- header: è la porzione di pagina che contiene il titolo (logo, titolo, sottotitolo, etc.)-->
+<header>
+	<table align="center">
+		<tr>
+			<td class="td"><img src="..\Logo.jpg" width="185" ></td>
+			<td class="td"> <h1 class="titolo" >Occhiali matematici</h1>
+				<p class="motto"> <I><small>Il miracolo dell'adeguatezza del linguaggio della matematica alla formulazione delle leggi della fisica è un dono meraviglioso che non comprendiamo né meritiamo.</I>
+— Eugene Wigner, <i>L'irragionevole efficacia della matematica </small></i></p>
+			</td>
+		</tr>
+	</table>
+</header>
+
+<!-- nav: è la porzione di pagina che contiene la barra di navigazione-->	
+<nav>
+	<!-- hr: crea una riga orizzontale -->
+	<a href="..\index.html" > Home </a>  &emsp;&emsp;&emsp;
+	<a href="..\TuttiIPost.html"> Tutti i post </a>  &emsp;&emsp;&emsp;
+	<a href="..\Strumenti.html"> Strumenti </a>  &emsp;&emsp;&emsp;
+	<a href="..\Contatti.html"> Contatti </a>  &emsp;&emsp;&emsp;
+	
+</nav>
+<!-- ------------------------------------------------------------------------------------------------------>
+
+<html>
+ 
+
+
+<section> 
+	
+<!-- article: sono i paragrafi del capitolo-->	
+<article>
+	<img src="VignettaPost05.png" width="40%">
+	<h1 class="titolo" >Tiki-taka o prestanza fisica? </h1>
+	
+<p>
+<i>a cura di Giovanni Malaguti</i>
+</p>
+<p>
+Il signor Franco e il suo grande concorrente, il signor Gaetano, sono stati i migliori ai loro tempi. Ora non è rimasto nessuno a fare il loro mestiere. Sembra più facile trovare un ciabattino o un idraulico che un libero.
+Dopo Gaetano Scirea e Franco Baresi, rispettivamente titolare e riserva della nazionale italiana ai campionati mondiali vinti in Spagna nel 1982, il ruolo del libero è sparito.
+</p>
+<p>
+Il gioco del calcio è uno sport in continua evoluzione. A inizi anni duemila, dopo la scomparsa del libero,
+si è inizialmente affermata la difesa a zona, che poi lentamente è tramontata per lasciare spazio alle difese a tre definite “ibride”, 
+fino ad arrivare a un tipo di calcio totale basato su duelli individuali a tutto campo. 
+</p>
+<p>
+Una lettura possibile di questa evoluzione tattica può muoversi tra due filosofie di gioco opposte: una più tecnica, che ricerca il possesso palla continuo (il cosiddetto <i>tiki-taka</i>, onomatopea che riproduce il suono dei passaggi) e una, invece, che concede il pallino del gioco agli avversari basando la sua strategia sulle ripartenze e sul pressing.  
+</p>
+<p>
+La domanda che ci poniamo quindi è: quali sono i fattori determinanti per vincere le partite? 
+</p>
+<p>
+Oggi è meglio investire sulla tecnicità dei giocatori o sulla loro intensità e resistenza fisica? 
+</p>
+<p>
+Questi sono quesiti estremamente interessanti non solo per indirizzare verso determinate scelte la campagna acquisti di società calcistiche, 
+ma anche per decidere come organizzare il programma di allenamenti estivi in vista di una nuova stagione.
+</p>
+<p>
+Per provare a rispondere a queste domande sono state raccolte per ogni squadra alcuni dati relativi al campionato di serie A 2024/2025 dal
+<td class="td"> <a href="https://www.legaseriea.it/serie-a" download class="col-link"> sito ufficiale della lega serie A</a></td>.
+</p>
+<p>
+Potete scaricare il file csv
+</p>
+	<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+<p>
+
+	<table align="center">
+		<tr>
+			<td class="td"> <a href="StatisticheCampionato2425.csv" download class="col-link"> Statistiche Campionato 2024-25</a> </td>
+		</tr>
+	</table>
+</p>
+
+oppure in formato xlsx:
+<p>
+	<table align="center">
+		<tr>
+			<td class="td"> <a href="StatisticheCampionato2425.xlsx" download class="col-link"> Statistiche Campionato 2024-25</a> </td>
+		</tr>
+	</table>
+</p>
+
+Per ogni squadra trovate:
+
+<ul>
+	<li>La distanza percorsa mediamente da una squadra nel corso di una partita</li>
+	<li>Il numero medio dei passaggi completati in una partita</li>
+	<li>Il numero di partite vinte nel campionato</li>
+	<li>Il numero di gol segnati nel campionato</li>
+</ul>
+
+<p><h2>Guida all’analisi</h2></p>
+
+
+<ul>
+	<li>Scegli uno dei parametri come rappresentativo del livello <i>tecnico</i> della squadra</li>
+	<li>Scegli uno dei parametri come rappresentativo del livello <i>atletico</i> della squadra</li>
+	<li>Metti in relazione questi parametri con quelli che indicano l'efficacia del gioco e valuta se c'è una relazione significativa</li>
+</ul>
+
+
+
+
+	<!-- ================================================= -->
+    <!--                    COMMENTI                       -->
+    <!-- ================================================= -->
+
+    <h2>Commenti</h2>
+
+	<hyvor-talk-comments
+		website-id="15902"
+		page-id="Post05A"
+	></hyvor-talk-comments>
+
+<!--
+
+<table align="center">
+		<tr>
+			<td class="td"><img src="..\Logo.jpg" width="100" ></td>
+			<td class="td"> <a href="Post05B-Calcio.html" > <h3 class="sottotitolo">Tiki-taka o prestanza fisica <br /> La nostra analisi</h3> </a>
+			</td>
+		</tr>
+</table>
+-->
