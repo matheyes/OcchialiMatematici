@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- inizio della pagina web-->
+
+<html>
+
+<!-- head: contiene tutto ciò che non si vede del sito-->
+<head>
+	<!-- rende il sito responsive: adattabile a vari tipi di device-->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- importa il file di stile css con le caratteristiche grafiche del sito-->
+	<link rel="stylesheet" type="text/css" href="..\stile.css">
+
+	<!-- definisce il nome della cartella del bowser-->
+	<title> 
+	Calcio
+	</title> 
+	
+	<!-- per usare latex-->
+	<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+	
+	<!-- CONTATORE -->
+	<script data-goatcounter="https://occhialimatematici.goatcounter.com/count"
+    async src="//gc.zgo.at/count.js"></script>
+    
+    <!-- COMMENTI -->
+    <script async src="https://talk.hyvor.com/embed/embed.js" type="module"></script>
+    
+    <style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+    
+</head>
+
+	
+<!-- body: qui va messo tutto ciò che si vede nella pagina-->	
+<body>  
+
+<!-- header: è la porzione di pagina che contiene il titolo (logo, titolo, sottotitolo, etc.)-->
+<header>
+	<table align="center">
+		<tr>
+			<td class="td"><img src="..\Logo.jpg" width="185" ></td>
+			<td class="td"> <h1 class="titolo" >Occhiali matematici</h1>
+				<p class="motto"> <I><small>Il miracolo dell'adeguatezza del linguaggio della matematica alla formulazione delle leggi della fisica è un dono meraviglioso che non comprendiamo né meritiamo.</I>
+— Eugene Wigner, <i>L'irragionevole efficacia della matematica </small></i></p>
+			</td>
+		</tr>
+	</table>
+</header>
+
+<!-- nav: è la porzione di pagina che contiene la barra di navigazione-->	
+<nav>
+	<!-- hr: crea una riga orizzontale -->
+	<a href="..\index.html" > Home </a>  &emsp;&emsp;&emsp;
+	<a href="..\TuttiIPost.html"> Tutti i post </a>  &emsp;&emsp;&emsp;
+	<a href="..\Strumenti.html"> Strumenti </a>  &emsp;&emsp;&emsp;
+	<a href="..\Contatti.html"> Contatti </a>  &emsp;&emsp;&emsp;
+	
+</nav>
+<!-- ------------------------------------------------------------------------------------------------------>
+
+<html>
+ 
+
+
+<section> 
+	
+<!-- article: sono i paragrafi del capitolo-->	
+<article>
+	<img src="VignettaPost05.png" width="20%">
+	<h1 class="titolo" >Tiki-taka o prestanza fisica? </h1>
+	
+
+<p>
+Quante volte abbiamo sentito dire che per vincere una partita bisogna correre di più degli avversari? Soprattutto nel calcio di oggi fatto di pressing asfissiante e duelli individuali a tutto campo questo sembra sempre più vero. Ma correre di più si traduce effettivamente in un vantaggio competitivo in termini di gol segnati e partite vinte? O è la tecnica, ovvero la capacità di controllare il gioco attraverso passaggi precisi ad avere un ruolo più incisivo?
+</p>
+<p>
+Per rispondere a queste domande abbiamo effettuato un’analisi bivariata tra le variabili che esprimono la prestanza atletica e la tecnica da una parte e gli obiettivi di gioco dall'altra, cioè segnare gol e vincere partite. In particolare abbiamo considerato la distanza corsa dai giocatori di una squadra come rappresentativa della prestanza atletica e il numero di passaggi completati come rappresentativo dell'abilità tecnica e abbiamo studiato l’eventuale esistenza di una correlazione lineare tra queste grandezze e i gol segnati e la distanza percorsa. 
+</p>
+<p>
+I grafici riportati sotto sono i risultati ottenuti da questa analisi, relativi al legame tra distanza percorsa e gol fatti o partite vinte. In ogni grafico i punti in blu rappresentano i dati delle singole squadre e la retta tratteggiata in rosso è la retta di regressione lineare, la cui equazione è riportata in grafico. Sotto l'equazione è indicato anche il quadrato del coefficiente di correlazione
+</p>
+
+<p>
+<img src="GolVsDistanza.PNG" width="49%">
+<img src="VittorieVsDistanza.PNG" width="49%">
+</p>
+
+<p>
+Osserviamo che la correlazione è molto debole, statisticamente irrilevante.
+Questo è legato anche al fatto che in realtà c'è pochissima variabilità nella distanza percorsa mediamente da una squadra in una partita. Possiamo visualizzare questo aspetto rappresentando il grafico della distribuzione delle distanze.
+
+</p>
+<p>
+<img src="DistribuzioneDistanza.PNG" width="60%">
+</p>
+<p>
+ Tutte le squadre si discostano molto poco dal valore mediale di 114.5 km. La deviazione standard, che misura la variabilità del nostro insieme di dati, è di solo 1,55 km. Solo la squadra Napoli ha un valore della distanza percorsa significativamente superiore alle altre.  
+ Questo risultato rispecchia il fatto che, nel sistema calcistico contemporaneo improntato molto sui duelli uno contro uno a tutto campo, ogni giocatore rincorre il suo diretto avversario per tutta la partita, dunque nel complesso le squadre corrono in media una distanza molto simile. 
+Possiamo concludere che l’intensità fisica in termini di chilometri percorsi non influenza in modo significativo il numero di gol segnati o di partite vinte. 
+
+</p>
+<p>
+Analizziamo ora l'effetto della abilità tecnica, rappresentata dal numero di passaggi completati a partita, sempre in relazione con il numero di partite vinte e di gol segnati. 
+
+</p>
+<p>
+<img src="GolVsPassaggi.PNG" width="49%">
+<img src="VittorieVsPassaggi.PNG" width="49%">
+</p>
+<p>
+In entrambi i casi esiste una significativa correlazione lineare positiva tra le variabili rappresentate; nel caso delle partite vinte il coefficiente di correlazione è 0,82: questo significa che all’aumentare del numero di passaggi completati tende ad aumentare in modo proporzionale anche il numero di partite vinte. Inoltre l’indice di determinazione \( R^2 \) è pari a 0,68, dunque il 68% della variabilità delle partite vinte può essere spiegata dal numero di passaggi completati.
+
+La correlazione lineare che osserviamo nel quarto grafico è anche leggermente più robusta, con \(r=0,85 \); L’indice \( R^2 \) assume il valore positivo di 0,73: dunque il 73% della variabilità dei gol fatti è spiegata dalla relazione lineare con il numero di passaggi completati.  
+Inoltre interpretiamo il valore del coefficiente angolare della retta di regressione (0,18): esso indica che con 10 passaggi completati in più in media a partita si segnerebbero in media quasi 2 gol in più a stagione. 
+
+
+</p>
+<p>
+Riassumendo, l’analisi ha messo in luce come la parte tecnica rappresentata dalla capacità di controllare il possesso palla influenzi altamente sia il numero di partite vinte sia i gol segnati, mentre la prestanza fisica non contribuisce in modo significativo alla vittoria (fermo restando la necessità di correre 115 km a partita, circa 12 km a testa...). 
+</p>
+Per concludere analizziamo in dettaglio 3 partite del campionato di serie a 2024/2025 all’interno delle quali è presente una grande differenza nel risultato tra le due squadre. Verifichiamo se questa differenza è presente in una qualche statistica tra quelle sopra analizzate.
+<p>
+La prima partita è Empoli-Inter giocata il 10 ottobre 2024, vinta 3 a 0 dall’Inter. In questo match rileviamo una differenza importante sia nei chilometri corsi che nei passaggi completati. Infatti l'Inter ha corso 110 km mentre l’Empoli solo 104 (si ricordi che la deviazione standard era di 1,55 km), e ha completato 686 passaggi contro gli 162 degli avversari. 
+</p>
+
+
+<p>
+La seconda partita è Atalanta-Verona giocata nella IX giornata di serie a 2024/2025, vinta 6 a 1 dall’Atalanta. I chilometri corsi dai padroni di casa sono 112 contro 114 dei diretti avversari, mentre i passaggi completati sono 713 contro 273. In questo caso, se da un lato i passaggi completati evidenziano il dominio della società bergamasca, il Verona corre leggermente di più dei suoi avversari. 
+</p>
+
+
+<p>
+La terza partita riportata è Milan-Venezia del 14 settembre 2024, terminata 4 a 0 per la squadra di Milano. In questo terzo esempio la differenza di chilometri corsi dalle due squadre è minima (112 contro 113), mentre diventa molto grande per quanto riguarda i passaggi completati, 523 contro 285. 
+</p>
+
+<p>
+Questi tre esempi confermano i risultati dell'analisi precedente; infatti la distanza corsa influenza molto poco il risultato della partita (accade addirittura che corra di più la squadra che perde) mentre la differenza sostanziale si trova nel numero di passaggi completati. 
+</p>
+
+
+
+
+
